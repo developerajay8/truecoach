@@ -29,9 +29,14 @@ export default function Header() {
         </div>
 
         {/* RIGHT BUTTON */}
-        <button className="bg-pink-500 hover:bg-pink-600 transition-all duration-300 text-white text-[12px] md:text-base px-5 md:px-6 py-2 md:py-2.5 rounded-full font-semibold shadow-lg">
+        <a
+          href="https://superprofile.bio/vp/69d399e46e0e1f0013a5d8ef"
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center justify-center bg-pink-500 hover:bg-pink-600 transition-all duration-300 text-white text-[12px] md:text-base px-5 md:px-6 py-2 md:py-2.5 rounded-full font-semibold shadow-lg cursor-pointer"
+        >
           ₹299 Buy Karo →
-        </button>
+        </a>
       </div>
     </div>
   );

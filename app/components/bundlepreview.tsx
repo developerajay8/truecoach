@@ -98,8 +98,11 @@ export default function BundlePreview() {
 
         
         {/* CTA Button */}
-          <button
-            className="w-full py-4 sm:py-5 rounded-2xl text-white font-black text-[13px] sm:text-lg tracking-wide transition-all duration-300 relative overflow-hidden group"
+          <a
+            href="https://superprofile.bio/vp/69d399e46e0e1f0013a5d8ef"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex w-full items-center justify-center py-4 sm:py-5 rounded-2xl text-white font-black text-[13px] sm:text-lg tracking-wide transition-all duration-300 relative overflow-hidden group cursor-pointer"
             style={{
               background: "linear-gradient(135deg, #ff1f6d 0%, #ff5a8d 50%, #ff1f6d 100%)",
               backgroundSize: "200% 200%",
@@ -119,7 +122,7 @@ export default function BundlePreview() {
                 animation: "shimmer 1.5s infinite",
               }}
             />
-          </button>
+          </a>
 
         {/* Footer note */}
         <p className="text-center text-[#4b5563] text-xs sm:text-sm mt-4">

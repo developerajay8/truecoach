@@ -32,8 +32,11 @@ export default function FinalClosing() {
           {/* CTA Button */}
          
 
-          <button
-            className="w-full py-4 sm:py-5 mb-4 rounded-2xl text-white font-black text-[13px] sm:text-lg tracking-wide transition-all duration-300 relative overflow-hidden group"
+          <a
+            href="https://superprofile.bio/vp/69d399e46e0e1f0013a5d8ef"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex w-full items-center justify-center py-4 sm:py-5 mb-4 rounded-2xl text-white font-black text-[13px] sm:text-lg tracking-wide transition-all duration-300 relative overflow-hidden group cursor-pointer"
             style={{
               background: "linear-gradient(135deg, #ff1f6d 0%, #ff5a8d 50%, #ff1f6d 100%)",
               backgroundSize: "200% 200%",
@@ -53,7 +56,7 @@ export default function FinalClosing() {
                 animation: "shimmer 1.5s infinite",
               }}
             />
-          </button>
+          </a>
 
         
 
@@ -102,12 +105,15 @@ export default function FinalClosing() {
           {/* Links */}
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mb-5">
             {["Privacy Policy", "Terms of Service", "Refund Policy", "Contact Us"].map((link) => (
-              <button
+              <a
                 key={link}
-                className="text-[#4b5563] hover:text-[#9ca3af] text-xs sm:text-sm transition-colors duration-200"
+                href="https://superprofile.bio/vp/69d399e46e0e1f0013a5d8ef"
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#4b5563] hover:text-[#9ca3af] text-xs sm:text-sm transition-colors duration-200 cursor-pointer"
               >
                 {link}
-              </button>
+              </a>
             ))}
           </div>
 

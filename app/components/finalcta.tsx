@@ -86,8 +86,11 @@ export default function FinalCTA() {
         </div>
 
         {/* CTA Button */}
-         <button
-            className="w-full mb-4 py-4 sm:py-5 rounded-2xl text-white font-black text-[13px] sm:text-lg tracking-wide transition-all duration-300 relative overflow-hidden group"
+         <a
+            href="https://superprofile.bio/vp/69d399e46e0e1f0013a5d8ef"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex w-full mb-4 items-center justify-center py-4 sm:py-5 rounded-2xl text-white font-black text-[13px] sm:text-lg tracking-wide transition-all duration-300 relative overflow-hidden group cursor-pointer"
             style={{
               background: "linear-gradient(135deg, #ff1f6d 0%, #ff5a8d 50%, #ff1f6d 100%)",
               backgroundSize: "200% 200%",
@@ -107,7 +110,7 @@ export default function FinalCTA() {
                 animation: "shimmer 1.5s infinite",
               }}
             />
-          </button>
+          </a>
 
         {/* Trust line */}
         <p className="text-center text-[#4b5563] text-xs sm:text-sm mb-5">

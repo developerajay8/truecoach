@@ -253,24 +253,17 @@ export default function Hero() {
           </div>
 
           {/* CTA Button */}
-          <button
-            className="w-full py-4 sm:py-5 rounded-2xl text-white font-black text-[14px] sm:text-lg tracking-wide transition-all duration-300 relative overflow-hidden group"
+          <a
+            href="https://superprofile.bio/vp/69d399e46e0e1f0013a5d8ef"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex w-full items-center justify-center py-4 sm:py-5 rounded-2xl text-white font-black text-[14px] sm:text-lg tracking-wide transition-all duration-300 relative overflow-hidden group cursor-pointer"
             style={{
               background: "linear-gradient(135deg, #ff1f6d 0%, #ff5a8d 50%, #ff1f6d 100%)",
               backgroundSize: "200% 200%",
               
               fontFamily: "'Montserrat', 'Poppins', sans-serif",
             }}
-            // onMouseEnter={(e) => {
-            //   (e.currentTarget as HTMLButtonElement).style.boxShadow =
-            //     "0 0 60px rgba(255,61,127,0.7), 0 12px 40px rgba(255,31,109,0.6)";
-            //   (e.currentTarget as HTMLButtonElement).style.transform = "translateY(-2px) scale(1.01)";
-            // }}
-            // onMouseLeave={(e) => {
-            //   (e.currentTarget as HTMLButtonElement).style.boxShadow =
-            //     "0 0 40px rgba(255,61,127,0.5), 0 8px 30px rgba(255,31,109,0.4)";
-            //   (e.currentTarget as HTMLButtonElement).style.transform = "translateY(0) scale(1)";
-            // }}
           >
             <span className="relative z-10">
               हाँ, मुझे यह चाहिए — ₹299 में 🔥
@@ -284,9 +277,10 @@ export default function Hero() {
                 animation: "shimmer 1.5s infinite",
               }}
             />
-          </button>
+          </a>
 
           {/* Trust Badges */}
+          
           <div className="text-center mt-3">
             <p className="text-[10px] sm:text-xs text-[gray]">
               Instant Access • Video Included • 7-Day Guarantee
