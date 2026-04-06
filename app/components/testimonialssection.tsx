@@ -4,56 +4,62 @@ const testimonials = [
   {
     name: "Rahul M.",
     location: "Pune • Video + eBook",
-    avatar: "R",
-    avatarBg: "bg-gradient-to-br from-orange-400 to-rose-500",
+    avatar: "",
+    avatarBg: "from-orange-400/40 to-rose-500/40",
     stars: 5,
     text: "\"Shaadi ke 6 saal baad pehli baar wife ne kaha ki yeh sab kahan se seekha tune?\" Video guidance ne sab itna aasaan kar diya — ek baar try karo aur apna rishta badal ke dekho.\"",
     highlight: "30 din mein rishte mein complete transformation",
+    image: "/21.png",
   },
   {
     name: "Priya S.",
     location: "Delhi • Intimacy + Relationship",
-    avatar: "P",
-    avatarBg: "bg-gradient-to-br from-pink-400 to-purple-500",
+    avatar: "",
+    avatarBg: "from-pink-400/40 to-purple-500/40",
     stars: 5,
     text: "\"Mein hamesha in cheez discuss karna awkward lagta tha. But TrueCoach365 itna respectful aur shame-free tha! Partner ne 1st week mein hi bol diya ki kya ho gaya achanak se 😍\"",
     highlight: "1st week mein hi partner ne difference notice kiya",
+    image: "/22.png",
   },
   {
     name: "Ankit K.",
     location: "Bangalore • Couple",
-    avatar: "A",
-    avatarBg: "bg-gradient-to-br from-blue-400 to-cyan-500",
+    avatar: "",
+    avatarBg: "from-blue-400/40 to-cyan-500/40",
     stars: 5,
     text: "\"₹299 mein yeh itna sab? Hum dono ne saath padhna shuru kiya. 40 ideas try kar chuke hain — har ek ne kuch naya feel karaya. Video wala part toh next level hai.\"",
     highlight: "40+ techniques try kiya — har ek ne naya experience diya",
+    image: "/23.png",
   },
   {
     name: "Deepak R.",
     location: "Mumbai • Video • 10 Years",
-    avatar: "D",
-    avatarBg: "bg-gradient-to-br from-green-400 to-teal-500",
+    avatar: "",
+    avatarBg: "from-green-400/40 to-teal-500/40",
     stars: 5,
     text: "\"10 saal ki shaadi mein routine aa gayi thi. Is bundle ne literally hamare zindagi badal di. Abhi mein available hai toh wife ke saath bhi exactly share kar saka.\"",
     highlight: "10 saal purane rishte mein nai jaan aayi",
+    image: "/24.png",
   },
   {
     name: "Sneha T.",
     location: "Chennai • Single",
-    avatar: "S",
-    avatarBg: "bg-gradient-to-br from-violet-400 to-fuchsia-500",
+    avatar: "",
+    avatarBg: "from-violet-400/40 to-fuchsia-500/40",
     stars: 5,
     text: "\"Single hun lekin confidence build karna chahti thi. Is bundle ne mujhe itna confident bana diya. Priya coach ki guidance bahut practical aur non-judgmental thi.\"",
     highlight: "Confidence level 10x ho gaya — ready for next relationship",
+    image: "/25.png",
   },
   {
     name: "Vikram P.",
     location: "Gurgaon • Single",
-    avatar: "V",
-    avatarBg: "bg-gradient-to-br from-amber-400 to-orange-500",
+    avatar: "",
+    avatarBg: "from-amber-400/40 to-orange-500/40",
     stars: 5,
     text: "\"Mera girlfriend ne bola tha ki rishta mein kuch nayi baat laao. Yeh bundle exactly waisi cheez jo chahiye tha. Private link milta hai toh privacy ka koi darr nahi.\"",
     highlight: "Girlfriend aur relationship dono thash — mission accomplished!",
+    image: "/26.png",
   },
 ];
 
@@ -102,8 +108,18 @@ export default function TestimonialsSection() {
               {/* Top Row */}
               <div className="flex items-center justify-between mb-3">
                 <div className="flex items-center gap-3">
-                  <div className={`w-9 h-9 sm:w-10 sm:h-10 rounded-full ${t.avatarBg} flex items-center justify-center flex-shrink-0`}>
-                    <span className="text-white font-black text-sm">{t.avatar}</span>
+                  <div
+                    className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center flex-shrink-0 relative overflow-hidden"
+                    style={{
+                      backgroundImage: `url(${t.image})`,
+                      backgroundSize: "cover",
+                      backgroundPosition: "center",
+                    }}
+                  >
+                    {/* Gradient overlay */}
+                    <div className={`absolute inset-0 bg-linear-to-br ${t.avatarBg}`} />
+                    {/* Fallback initial */}
+                    <span className="relative z-10 text-white font-black text-sm">{t.avatar}</span>
                   </div>
                   <div>
                     <p className="text-white font-bold text-xs sm:text-sm">{t.name}</p>

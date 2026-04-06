@@ -15,16 +15,17 @@ export default function Header() {
       </div>
 
       {/* HEADER */}
-      <div className="w-full bg-black text-white px-4 md:px-10 py-4 flex items-center justify-between">
+      <div className="w-full bg-black text-white px-4 md:px-10 py-0 flex items-center justify-between">
         
         {/* LEFT SIDE */}
         <div className="flex flex-col">
-          <h1 className="text-[14px] md:text-xl font-bold relative">
+          {/* <h1 className="text-[14px] md:text-xl font-bold relative">
             TrueCoach<span className="text-pink-500 absolute top-[-4]">365</span>
           </h1>
           <p className="md:text-xs text-[10px] text-gray-400">
             Relationship & Intimacy Guide
-          </p>
+          </p> */}
+          <img src="/logo.png" className=" md:w-[180px] w-[120px]" alt="" />
         </div>
 
         {/* RIGHT BUTTON */}

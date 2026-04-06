@@ -89,8 +89,9 @@ export default function FinalClosing() {
 
           {/* Logo */}
           <p className="font-black text-xl sm:text-2xl mb-2 tracking-wide">
-            <span className="text-white">TrueCoach</span>
-            <span className="text-[#f43f7f]">365</span>
+            {/* <span className="text-white">TrueCoach</span>
+            <span className="text-[#f43f7f]">365</span> */}
+            <img src="/logo.png" className="w-[200px] mx-auto" alt="" />
           </p>
 
           {/* Tagline */}

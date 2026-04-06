@@ -34,11 +34,11 @@ export default function CoachSection() {
 
           {/* Avatar */}
           <div className="flex flex-col items-center mb-4">
-            <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-br from-rose-400 via-pink-500 to-purple-600 flex items-center justify-center text-4xl sm:text-5xl mb-3 ring-4 ring-[#2a1f3d]">
-              👩
+            <div className=" rounded-full flex items-center justify-center text-4xl sm:text-5xl mb-3 ring-4 ring-[#2a1f3d]">
+              <img src="/Elegant portrait of Bhumi Pednekar.png" className="w-[100px] rounded-full" alt="" />
             </div>
             <h3 className="text-white font-black text-lg sm:text-xl">
-              Priya Sharma
+              Bhumi Pednekar
             </h3>
             <p className="text-[#f43f7f] text-xs sm:text-sm font-semibold mt-0.5">
               Certified Intimacy &amp; Relationship Coach

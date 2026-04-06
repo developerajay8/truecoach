@@ -2,7 +2,7 @@
 
 const products = [
   {
-    emoji: "💝",
+    emoji: "",
     title: "365 Romance & Intimacy Ideas",
     desc: "Har din ke liye ek naya idea — 365 unique, expert-verified techniques jo aapke rishte ko poore saal exciting rakhein.",
     tags: [
@@ -10,10 +10,11 @@ const products = [
       { label: "Hindi + English", color: "bg-[#1e293b] text-[#94a3b8]" },
       { label: "600+ Pages", color: "bg-[#1e293b] text-[#94a3b8]" },
     ],
-    gradient: "from-rose-900 via-red-950 to-zinc-900",
+    gradient: "from-rose-900/40 via-red-950/30 to-black/80",
+    image: "/9.png",
   },
   {
-    emoji: "🔥",
+    emoji: "",
     title: "69 Ways to Spice Up Your Rishta",
     desc: "69 proven methods jo aapke partner ko hamesha surprised aur deeply connected rakhein. Tested by 15,000+ Indians.",
     tags: [
@@ -21,10 +22,11 @@ const products = [
       { label: "Hindi + English", color: "bg-[#1e293b] text-[#94a3b8]" },
       { label: "🏆 Bestseller", color: "bg-[#7f1d1d] text-[#fca5a5]" },
     ],
-    gradient: "from-orange-900 via-red-900 to-zinc-900",
+    gradient: "from-orange-900/40 via-red-900/30 to-black/80",
+    image: "/10.png",
   },
   {
-    emoji: "🎥",
+    emoji: "",
     title: "★ Exclusive Video Guidance",
     desc: "Sirf TrueCoach365 mein milti hai yeh video guidance. Har technique visually explained — Hinglish mein, step-by-step.",
     tags: [
@@ -32,7 +34,8 @@ const products = [
       { label: "Private Access", color: "bg-[#1e1b4b] text-[#a5b4fc]" },
       { label: "✦ New", color: "bg-[#14532d] text-[#86efac]" },
     ],
-    gradient: "from-zinc-800 via-neutral-900 to-black",
+    gradient: "from-zinc-800/40 via-neutral-900/30 to-black/80",
+    image: "/11.png",
   },
 ];
 
@@ -79,9 +82,17 @@ export default function RomanceMasteryKit() {
             >
               {/* Thumbnail */}
               <div
-                className={`flex-shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-lg bg-gradient-to-br ${p.gradient} flex items-center justify-center text-2xl sm:text-3xl`}
+                className="flex-shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded-lg flex items-center justify-center text-2xl sm:text-3xl relative overflow-hidden"
+                style={{
+                  backgroundImage: `url(${p.image})`,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                }}
               >
-                {p.emoji}
+                {/* Gradient overlay */}
+                <div className={`absolute inset-0 bg-linear-to-br ${p.gradient}`} />
+                {/* Fallback emoji */}
+                <span className="relative z-10">{p.emoji}</span>
               </div>
 
               {/* Content */}

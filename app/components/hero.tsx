@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState, useEffect } from "react";
 
 export default function Hero() {
@@ -136,55 +137,58 @@ export default function Hero() {
           </div>
 
           {/* Product Cards */}
-          <div className="grid grid-cols-3 gap-2 sm:gap-3 mb-5">
-            {[
-              { label: "eBook 1", title: "365 Intimacy\nIdeas", emoji: "/image.png" },
-              { label: "eBook 2", title: "69 Ways to Spice\nUp", emoji: "🔥" },
-              { label: "Only Here", title: "Video Guidance", emoji: "🎥", highlight: true },
-            ].map((item, i) => (
-              <div
-                key={i}
-                className="rounded-xl overflow-hidden flex flex-col"
-                style={{
-                  
-                  
-                }}
-              >
-                {/* Thumbnail */}
-                <div
-                  className="w-full flex items-center justify-center"
-                  style={{
-                    aspectRatio: "4/3",
-                    background: "linear-gradient(135deg, #2a0d15, #1a0710)",
-                    fontSize: "2rem",
-                  }}
-                >
-                  {item.emoji}
-                </div>
-                {/* Label + Title */}
-                <div className="p-1.5 sm:p-2 text-center">
-                  {item.highlight && (
-                    <span
-                      className="text-[9px] sm:text-[10px] font-bold px-1.5 py-0.5 rounded-full mb-1 inline-block"
-                      style={{ background: "rgba(255,61,127,0.2)", color: "#ff3d7f" }}
-                    >
-                      ✦ Only Here
-                    </span>
-                  )}
-                  {!item.highlight && (
-                    <p className="text-[9px] sm:text-[10px] mb-0.5" style={{ color: "#7a5060" }}>
-                      {item.label}
-                    </p>
-                  )}
-                  <p
-                    className="text-[9px] sm:text-xs font-semibold text-white leading-tight whitespace-pre-line"
-                  >
-                    {item.title}
-                  </p>
-                </div>
-              </div>
-            ))}
+        <div className="grid grid-cols-3 gap-2 sm:gap-3 mb-5">
+      {[
+        {
+          label: "eBook 1",
+          title: "365 Intimacy\nIdeas",
+          image: "/one.png",
+        },
+        {
+          label: "eBook 2",
+          title: "69 Ways to Spice\nUp",
+          image: "/two.png",
+        },
+        {
+          label: "Only Here",
+          title: "Video Guidance",
+          image: "/three.png",
+          highlight: true,
+        },
+      ].map((item, i) => (
+        <div
+          key={i}
+          className="rounded-xl overflow-hidden flex flex-col"
+        >
+          {/* Thumbnail Image */}
+          <div className="relative w-full aspect-[4/3]">
+            <Image
+              src={item.image}
+              alt={item.title}
+              fill
+              className="object-cover"
+            />
           </div>
+
+          {/* Label + Title */}
+          <div className="p-1.5 sm:p-2 text-center">
+            {item.highlight ? (
+              <span className="text-[9px] sm:text-[10px] font-bold px-1.5 py-0.5 rounded-full mb-1 inline-block bg-pink-500/20 text-pink-400">
+                ✦ Only Here
+              </span>
+            ) : (
+              <p className="text-[9px] sm:text-[10px] mb-0.5 text-[#7a5060]">
+                {item.label}
+              </p>
+            )}
+
+            <p className="text-[9px] sm:text-xs font-semibold text-white leading-tight whitespace-pre-line">
+              {item.title}
+            </p>
+          </div>
+        </div>
+      ))}
+    </div>
 
           {/* Pricing */}
           <div className="text-center mb-2">

@@ -1,25 +1,25 @@
 "use client";
 
 const previewItems = [
-  { tag: "#1", title: "The Midnight Surprise Method", blur: true },
-  { tag: "#7", title: "Deep Connection Technique", blur: true },
-  { tag: "#21", title: "Partner Ko Mad Kar Do", blur: true },
-  { tag: null, title: "Unlock karo ₹299 mein", blur: true, locked: true },
-  { tag: null, title: "🔥 69 Hot Ways Inside →", blur: true },
-  { tag: null, title: "📹 Video Guide Exclusive →", blur: true },
-  { tag: null, title: "🌙 365 Raatain Badlo →", blur: true },
-  { tag: null, title: "✦ +300 More Inside →", blur: true },
+  { tag: "#1", title: "The Midnight Surprise Method", blur: true, image: "/1.png" },
+  { tag: "#7", title: "Deep Connection Technique", blur: true, image: "/2.png" },
+  { tag: "#21", title: "Partner Ko Mad Kar Do", blur: true, image: "/3.png" },
+  { tag: null, title: "Unlock karo ₹299 mein", blur: true, locked: true, image: "/4.png" },
+  { tag: null, title: "🔥 69 Hot Ways Inside →", blur: true, image: "/5.png" },
+  { tag: null, title: "📹 Video Guide Exclusive →", blur: true, image: "/6.png" },
+  { tag: null, title: "🌙 365 Raatain Badlo →", blur: true, image: "/7.png" },
+  { tag: null, title: "✦ +300 More Inside →", blur: true, image: "/8.png" },
 ];
 
-const gradients = [
-  "from-rose-900 via-red-950 to-black",
-  "from-red-900 via-rose-950 to-zinc-900",
-  "from-zinc-800 via-neutral-900 to-black",
-  "from-purple-900 via-violet-950 to-black",
-  "from-neutral-800 via-zinc-900 to-black",
-  "from-zinc-700 via-neutral-800 to-black",
-  "from-red-800 via-rose-900 to-zinc-950",
-  "from-zinc-800 via-stone-900 to-black",
+const overlayGradients = [
+  "from-rose-900/40 via-red-950/30 to-black/80",
+  "from-red-900/40 via-rose-950/30 to-black/80",
+  "from-pink-900/40 via-red-950/30 to-black/80",
+  "from-purple-900/50 via-violet-950/40 to-black/90",
+  "from-red-900/40 via-pink-950/30 to-black/80",
+  "from-rose-900/40 via-neutral-900/30 to-black/80",
+  "from-red-900/40 via-rose-900/30 to-black/80",
+  "from-pink-900/40 via-red-950/30 to-black/80",
 ];
 
 export default function BundlePreview() {
@@ -52,13 +52,21 @@ export default function BundlePreview() {
           {previewItems.map((item, i) => (
             <div
               key={i}
-              className={`relative rounded-xl overflow-hidden aspect-[4/3] bg-gradient-to-br ${gradients[i]} flex flex-col justify-end`}
+              className="relative rounded-xl overflow-hidden aspect-[4/3] flex flex-col justify-end"
+              style={{
+                backgroundImage: `url(${item.image})`,
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+              }}
             >
-              {/* Blur overlay */}
-              <div className="absolute inset-0 backdrop-blur-[2px] bg-black/30" />
+              {/* Image overlay with gradient */}
+              <div className={`absolute inset-0 bg-gradient-to-b ${overlayGradients[i]}`} />
 
-              {/* Fake image texture */}
-              <div className="absolute inset-0 opacity-20 bg-[radial-gradient(ellipse_at_30%_40%,_rgba(255,255,255,0.15)_0%,_transparent_70%)]" />
+              {/* Blur effect */}
+              <div className="absolute inset-0 backdrop-blur-[1px] opacity-30" />
+
+              {/* Shine texture */}
+              <div className="absolute inset-0 opacity-10 bg-[radial-gradient(ellipse_at_30%_40%,_rgba(255,255,255,0.2)_0%,_transparent_70%)]" />
 
               {/* Tag */}
               {item.tag && (
@@ -70,7 +78,7 @@ export default function BundlePreview() {
               {/* Lock icon for locked item */}
               {item.locked && (
                 <div className="absolute inset-0 flex items-center justify-center z-10">
-                  <div className="bg-black/60 rounded-full p-3">
+                  <div className="bg-black/60 rounded-full p-3 backdrop-blur-sm">
                     <svg className="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M10 2a4 4 0 00-4 4v2H5a2 2 0 00-2 2v7a2 2 0 002 2h10a2 2 0 002-2V10a2 2 0 00-2-2h-1V6a4 4 0 00-4-4zm2 6V6a2 2 0 10-4 0v2h4z" clipRule="evenodd" />
                     </svg>
@@ -79,7 +87,7 @@ export default function BundlePreview() {
               )}
 
               {/* Bottom label */}
-              <div className="relative z-10 p-2.5 bg-gradient-to-t from-black/80 to-transparent">
+              <div className="relative z-10 p-2.5 bg-gradient-to-t from-black/90 via-black/50 to-transparent">
                 <p className="text-white text-xs sm:text-sm font-semibold leading-snug">
                   {item.title}
                 </p>
